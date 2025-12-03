@@ -56,6 +56,7 @@ export interface NodeConfig {
   id: string;
   type: string;
   name: string;
+  debugMode?: boolean;
   configuration: Record<string, unknown>;
   additionalInfo: {
     description?: string;
@@ -559,6 +560,7 @@ export const nodeCategories: NodeCategory[] = [
     nodes: [
       { type: "filter/jsFilter", label: "JS过滤", icon: "Filter", desc: "JavaScript 过滤器" },
       { type: "filter/exprFilter", label: "表达式过滤", icon: "Code", desc: "Expr 表达式过滤" },
+      { type: "transform/exprTransform", label: "表达式转换", icon: "Code", desc: "Expr 表达式转换" },
       { type: "transform/jsTransform", label: "JS转换", icon: "Code", desc: "JavaScript 转换" },
       { type: "action/log", label: "日志", icon: "FileJson", desc: "记录日志" },
     ],

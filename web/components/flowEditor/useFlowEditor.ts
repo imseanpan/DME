@@ -146,7 +146,7 @@ export function useFlowEditor(screenToFlowPosition: (pos: { x: number; y: number
 
       setNodes((nds: Node[]) => [...nds, newNode]);
     },
-    [getNextNodeId, setNodes, saveHistory, screenToFlowPosition, setStoreNodes]
+    [getNextNodeId, setNodes, saveHistory, screenToFlowPosition]
   );
 
   const onDragOver = useCallback((event: DragEvent) => {
